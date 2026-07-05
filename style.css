@@ -1,0 +1,201 @@
+.service-card {
+            transition: all 0.3s ease;
+            border: none;
+            border-radius: 15px;
+            overflow: hidden;
+            background: linear-gradient(145deg, #ffffff, #f3f3f3);
+            box-shadow: 5px 5px 15px #d9d9d9, -5px -5px 15px #ffffff;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 8px 8px 20px #d1d1d1, -8px -8px 20px #ffffff;
+        }
+        
+        .icon-wrapper {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto;
+            
+        }
+        
+        .custom-badge {
+            background: linear-gradient(135deg, #6366f1, #8b5cf6);
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 500;
+        }
+        
+        .service-title {
+            color: #2d3748;
+            font-weight: 600;
+        }
+        
+        .service-text {
+            color: #718096;
+            font-size: 0.95rem;
+        }
+
+        body {
+            background-color: #f8f9fa;
+            min-height: 100vh;
+            padding: 40px 0;
+        }
+
+        body{
+    font-family: Arial, Helvetica, sans-serif;
+    background:#fff;
+}
+
+
+/* Main Section */
+
+.portfolio-section{
+    padding:70px 0;
+}
+
+
+/* Header */
+
+.small-title{
+    font-size:11px;
+    letter-spacing:1px;
+    color:#5b35ff;
+    text-transform:uppercase;
+    font-weight:600;
+    margin-bottom:8px;
+}
+
+
+.main-title{
+    font-size:32px;
+    font-weight:700;
+    margin:0;
+    color:#111;
+}
+
+
+.description{
+    font-size:13px;
+    line-height:1.7;
+    color:#777;
+    max-width:330px;
+}
+
+
+/* Cards */
+
+.work-card{
+
+    background:#fff;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 8px 25px rgba(0,0,0,0.08);
+    transition:.3s;
+}
+
+
+.work-card:hover{
+    transform:translateY(-5px);
+}
+
+
+/* Image Placeholder */
+
+.card-image{
+    height:300px;
+    background:#c6c6c6;
+}
+
+.row.g-4{
+    padding-left:40px;
+    padding-right:40px;
+}
+
+
+/* Card Content */
+
+.card-content{
+    padding:18px 20px;
+}
+
+
+.card-title{
+    font-size:14px;
+    font-weight:600;
+    color:#111;
+    margin-bottom:6px;
+}
+
+
+.card-category{
+    font-size:11px;
+    color:#777;
+}
+
+.pricing-card {
+    border: none;
+    border-radius: 15px;
+}
+
+
+.feature-list li {
+    margin-bottom: 0.8rem;
+    color: #6c757d;
+}
+
+.popular-badge {
+    position: absolute;
+    top: -12px;
+    right: 20px;
+    border-radius: 20px;
+}
+
+.gradient-custom {
+    background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
+}
+
+
+.button a{
+    background-color: #5b35ff;
+}
+
+footer {
+    background-color: #343a40;
+    color: #fff;
+    padding: 3rem 0;
+  }
+
+  .social-icons a {
+    font-size: 1.25rem;
+  }
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    .portfolio-section{
+        padding:40px 20px;
+    }
+
+
+    .main-title{
+        font-size:26px;
+    }
+
+
+    .description{
+        margin-top:15px;
+    }
+
+
+    .card-image{
+        height:200px;
+    }
+
+}
